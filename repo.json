@@ -1,0 +1,17 @@
+[
+  {
+    "Author": "Jayrotto",
+    "Name": "Perverts Paradise",
+    "InternalName": "EmperorsNewClothes",
+    "Punchline": "Applies the Emperor's New outfit to nearby female characters via Glamourer.",
+    "Description": "Scans nearby player characters and applies \"The Emperor's New Robe\" and \"The Emperor's New Breeches\" to female characters using Glamourer's IPC.requires Penumbra and Glamourer.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Jayrotto/Perverts-Paradise",
+    "Tags": ["glamour"],
+    "DalamudApiLevel": 15,
+    "AssemblyVersion": "0.1.0.0",
+    "DownloadLinkInstall": "https://github.com/Jayrotto/Perverts-Paradise/releases/download/release/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Jayrotto/Perverts-Paradise/releases/download/release/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Jayrotto/Perverts-Paradise/releases/download/release/latest.zip"
+  }
+]
