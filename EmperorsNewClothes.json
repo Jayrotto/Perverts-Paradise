@@ -2,7 +2,7 @@
   "Author": "Jayrotto",
   "Name": "Perverts Paradise",
   "InternalName": "EmperorsNewClothes",
-  "AssemblyVersion": "0.2.0.0",
+  "AssemblyVersion": "0.3.0.0",
   "Description": "Scans nearby player characters and applies \"The Emperor's New Robe\" and \"The Emperor's New Breeches\" to female characters using Glamourer's IPC. requires Penumbra and Glamourer.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Jayrotto/Perverts-Paradise",
